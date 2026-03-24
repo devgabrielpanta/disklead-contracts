@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    /* Módulos e Compilação */
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "lib": ["ES2022"],
+
+    /* Diretórios */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Geração de Tipos (O coração desse repositório) */
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+
+    /* Verificações de Tipo e Segurança */
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
